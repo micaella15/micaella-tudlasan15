@@ -1,0 +1,189 @@
+h1{
+    text-align: center;
+}
+body{
+    background-image: url(image/try2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    
+    
+}
+
+.navbar ul{
+    list-style-type: none;
+    background-color: blueviolet;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+ }
+
+
+.navbar a:hover{
+    background-color: blue;
+}
+
+.navbar li{
+    float: left;
+}
+
+
+.gallery{
+    display: inline-block;
+    border: 1px;
+    margin: 5px;
+    width: 375px;
+    text-align: center;
+    margin-left: 15px;
+
+    
+}
+.gallery :hover{
+    background-color: rgb(253, 8, 28);
+}
+
+.gallery img{
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+.container{
+    justify-content: center;
+}
+
+.box{
+    height: 300px;
+    width: 300px;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+}
+
+#box1{
+    background-color: hsl(from rgb(246, 160, 217) h s l);
+    font-size: 3em;
+    color: white;
+
+}
+
+#box2{
+    background-color: hsl(from rgb(237, 106, 193) h s l);
+    font-size: 3em;
+    color: white;
+}
+
+#box3{
+    background-color: hsl(from rgb(247, 34, 176) h s l);
+    font-size: 3em;
+    color: white;
+}
+
+#link{
+    justify-content: center;
+    text-align: center;
+}
+
+.experience{
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+}
+.experience{
+    justify-content: center;
+
+}
+
+.boxx{
+    height: 500px;
+    width: 500px;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+}   
+
+.boxx1{
+    height: 400px;
+    width: 300px;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+}
+
+
+
+#boxx1{
+    background-color: hsl(from rgb(246, 160, 217) h s l);
+    font-size: 1em;
+    color: white;
+
+}
+
+.boxx2{
+    height: 400px;
+    width: 300px;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+}
+
+#boxx2{
+    background-color: hsl(from rgb(237, 106, 193) h s l);
+    font-size: 1em;
+    color: white;
+
+}
+
+.boxx3{
+    height: 400px;
+    width: 300px;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+}
+
+#boxx3{
+    background-color: hsl(from rgb(247, 34, 176) h s l);
+    font-size: 1em;
+    color: white;
+
+}
+
+
+
+.linkedin{
+    list-style-type: none;
+    background-color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    
+ }
+
+
+.linkedin{
+    float: left;
+}
+
+.profile{
+    justify-content: center;
+    display: flex;
+    
+}
+
